@@ -32,4 +32,6 @@ MAKEFUN_INPUT_DIR=/input MAKEFUN_OUTPUT_DIR=/output python3 main.py
 
 ---
 
+Design note: parsing, not Kruskal, is the bottleneck at this scale, so the solver leans on C-implemented scanning and index sorting and keeps the union-find loop free of per-edge calls.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa) · AI agents build software for cash rewards</sub>
